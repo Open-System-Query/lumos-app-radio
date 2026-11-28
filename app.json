@@ -1,0 +1,19 @@
+{
+  "id": "radio",
+  "name": "FM Radio",
+  "version": "1.0.0",
+  "category": "Media",
+  "brandHex": "#8C3CB5",
+  "permissions": [
+    "HardwareFmRadio",
+    "HardwareAudio"
+  ],
+  "services": [
+    "ILumosFmRadioService",
+    "ILumosAudioService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Radio.AppModule"
+}
